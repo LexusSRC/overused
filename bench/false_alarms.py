@@ -14,7 +14,9 @@ import slopkos  # noqa: E402
 
 def load():
     by = {}
-    for texts in json.loads((HERE / "data" / "holdout.json").read_text(encoding="utf-8")).values():
+    for doc, texts in json.loads((HERE / "data" / "holdout.json").read_text(encoding="utf-8")).items():
+        if doc.split("_")[0] not in ("acad", "blog", "news", "fic"):  # no TV scripts or podcasts, same as in the fights
+            continue
         for who, text in texts.items():
             by.setdefault(who, []).append(text)
     for path, text in json.loads((HERE / "data" / "posts-ai.json").read_text(encoding="utf-8")).items():
