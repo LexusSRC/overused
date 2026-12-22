@@ -1,0 +1,5800 @@
+{
+ "texts": {
+  "2024-25": {
+   "human": 1595,
+   "ai": 6380,
+   "writers": {
+    "Claude Haiku 4.5": 1595,
+    "GPT-5 mini": 1595,
+    "GPT-4o": 1595,
+    "Llama 3 70B": 1595
+   }
+  },
+  "late 2026": {
+   "human": 90,
+   "ai": 118,
+   "writers": {
+    "Claude Fable 5.2": 14,
+    "GPT-6.1": 14,
+    "Claude Opus 5.5": 14,
+    "Claude Sonnet 5.5": 14,
+    "GPT-6.1 Terra": 14,
+    "a mix of Claude 5.5 models and GPT-6.1": 48
+   }
+  }
+ },
+ "signs": {
+  "delve": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 2.1,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 5.8,
+     "Llama 3 70B": 2.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "tapestry": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 6.3,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.4,
+     "GPT-5 mini": 0.6,
+     "GPT-4o": 21.9,
+     "Llama 3 70B": 2.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "testament to": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 6.5,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.6,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 17.6,
+     "Llama 3 70B": 7.5
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "underscore": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 7.1,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 4.9,
+     "GPT-5 mini": 3.4,
+     "GPT-4o": 18.6,
+     "Llama 3 70B": 1.5
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "showcase": {
+   "2024-25": {
+    "human": 0.6,
+    "ai": 1.3,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 0.6,
+     "GPT-4o": 3.0,
+     "Llama 3 70B": 1.2
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "pivotal": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 4.4,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 0.8,
+     "GPT-4o": 16.0,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "crucial": {
+   "2024-25": {
+    "human": 2.0,
+    "ai": 10.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 6.8,
+     "GPT-5 mini": 3.1,
+     "GPT-4o": 20.6,
+     "Llama 3 70B": 10.6
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "paramount": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 2.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 2.0,
+     "GPT-5 mini": 0.6,
+     "GPT-4o": 5.3,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "intricate": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 7.1,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 2.3,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 21.8,
+     "Llama 3 70B": 3.9
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "interplay": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 4.3,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.9,
+     "GPT-5 mini": 2.0,
+     "GPT-4o": 10.8,
+     "Llama 3 70B": 2.6
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "vibrant": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 4.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.6,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 12.4,
+     "Llama 3 70B": 2.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "robust": {
+   "2024-25": {
+    "human": 1.6,
+    "ai": 8.8,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 8.5,
+     "GPT-5 mini": 11.5,
+     "GPT-4o": 12.7,
+     "Llama 3 70B": 2.4
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "seamless": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 2.4,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.9,
+     "GPT-5 mini": 0.2,
+     "GPT-4o": 7.5,
+     "Llama 3 70B": 1.0
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "leverage": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 4.3,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 3.3,
+     "GPT-5 mini": 2.7,
+     "GPT-4o": 9.5,
+     "Llama 3 70B": 1.5
+    }
+   },
+   "late 2026": {
+    "human": 7.8,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "foster": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 6.4,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.6,
+     "GPT-5 mini": 2.6,
+     "GPT-4o": 20.2,
+     "Llama 3 70B": 1.3
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "elevate": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 1.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.0,
+     "GPT-5 mini": 0.9,
+     "GPT-4o": 2.4,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "unlock": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 1.3,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 3.2,
+     "Llama 3 70B": 1.3
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "empower": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 1.8,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.4,
+     "GPT-5 mini": 0.6,
+     "GPT-4o": 5.0,
+     "Llama 3 70B": 1.1
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "enhance": {
+   "2024-25": {
+    "human": 3.8,
+    "ai": 14.9,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 19.9,
+     "GPT-5 mini": 10.1,
+     "GPT-4o": 23.4,
+     "Llama 3 70B": 6.1
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "streamline": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 0.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 0.5,
+     "GPT-4o": 0.9,
+     "Llama 3 70B": 0.2
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "landscape (figurative)": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.4,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 1.2,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "realm": {
+   "2024-25": {
+    "human": 0.5,
+    "ai": 3.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.8,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 8.3,
+     "Llama 3 70B": 1.4
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "multifaceted": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 4.5,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 4.1,
+     "GPT-5 mini": 0.9,
+     "GPT-4o": 9.0,
+     "Llama 3 70B": 4.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "nuanced": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 6.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 4.1,
+     "GPT-5 mini": 2.6,
+     "GPT-4o": 12.4,
+     "Llama 3 70B": 5.1
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "holistic": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 2.4,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.1,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 6.6,
+     "Llama 3 70B": 1.6
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "meticulous": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 2.7,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.6,
+     "GPT-5 mini": 1.1,
+     "GPT-4o": 7.2,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "comprehensive": {
+   "2024-25": {
+    "human": 1.8,
+    "ai": 10.0,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 17.9,
+     "GPT-5 mini": 1.9,
+     "GPT-4o": 13.0,
+     "Llama 3 70B": 7.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "transformative": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 1.6,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.9,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 4.8,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "groundbreaking": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.4,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 1.3,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "profound": {
+   "2024-25": {
+    "human": 0.8,
+    "ai": 7.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 8.2,
+     "GPT-5 mini": 1.1,
+     "GPT-4o": 17.4,
+     "Llama 3 70B": 2.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "enduring": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 3.2,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.6,
+     "GPT-5 mini": 1.1,
+     "GPT-4o": 9.9,
+     "Llama 3 70B": 1.2
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "resonate": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 4.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.3,
+     "GPT-5 mini": 0.7,
+     "GPT-4o": 12.8,
+     "Llama 3 70B": 1.4
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "navigate": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 4.2,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.7,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 10.1,
+     "Llama 3 70B": 4.7
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "embark": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 1.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 0.7,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 3.9,
+     "Llama 3 70B": 1.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "beacon": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 2.4,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.6,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 5.8,
+     "Llama 3 70B": 2.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "symphony": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 2.6,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 0.2,
+     "GPT-4o": 8.7,
+     "Llama 3 70B": 1.2
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "align with": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 3.1,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 3.0,
+     "GPT-5 mini": 1.5,
+     "GPT-4o": 7.7,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "garner": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 0.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 2.0,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "bolster": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 2.0,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 1.2,
+     "GPT-4o": 6.5,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "stark": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 3.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.6,
+     "GPT-5 mini": 0.7,
+     "GPT-4o": 7.5,
+     "Llama 3 70B": 3.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "palpable": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 3.6,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.6,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 9.9,
+     "Llama 3 70B": 3.6
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "breathtaking": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 0.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.4,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 1.0,
+     "Llama 3 70B": 1.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "nestled": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 1.2,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.4,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 3.6,
+     "Llama 3 70B": 0.5
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "bustling": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 2.3,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.4,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 6.8,
+     "Llama 3 70B": 1.8
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "boasts": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 0.2,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 0.6
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "cutting-edge": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 1.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 3.0,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "game-changer": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.3,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.9
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "state-of-the-art": {
+   "2024-25": {
+    "human": 0.5,
+    "ai": 0.3,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.7,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "quietly": {
+   "2024-25": {
+    "human": 1.8,
+    "ai": 3.9,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 2.9,
+     "GPT-5 mini": 5.6,
+     "GPT-4o": 5.4,
+     "Llama 3 70B": 1.9
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 11.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 21.4,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 12.5
+    }
+   }
+  },
+  "quiet (figurative)": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 1.1,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.9,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 1.9,
+     "Llama 3 70B": 1.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "genuinely": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 3.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 9.0,
+     "GPT-5 mini": 0.7,
+     "GPT-4o": 1.6,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 8.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 12.5
+    }
+   }
+  },
+  "honestly": {
+   "2024-25": {
+    "human": 0.9,
+    "ai": 2.4,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 7.0,
+     "GPT-5 mini": 1.3,
+     "GPT-4o": 1.1,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 5.6,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "actually": {
+   "2024-25": {
+    "human": 7.6,
+    "ai": 6.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 18.0,
+     "GPT-5 mini": 4.6,
+     "GPT-4o": 1.2,
+     "Llama 3 70B": 2.9
+    }
+   },
+   "late 2026": {
+    "human": 23.3,
+    "ai": 41.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 35.7,
+     "Claude Opus 5.5": 42.9,
+     "Claude Sonnet 5.5": 50.0,
+     "GPT-6.1 Terra": 35.7,
+     "a mix of Claude 5.5 models and GPT-6.1": 47.9
+    }
+   }
+  },
+  "load-bearing": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "footgun": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "sharp edges": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.2,
+     "GPT-4o": 0.4,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "deliberate": {
+   "2024-25": {
+    "human": 1.5,
+    "ai": 4.7,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 7.8,
+     "GPT-5 mini": 5.0,
+     "GPT-4o": 4.1,
+     "Llama 3 70B": 1.9
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 22.9,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 42.9,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 28.6,
+     "a mix of Claude 5.5 models and GPT-6.1": 20.8
+    }
+   }
+  },
+  "subtle": {
+   "2024-25": {
+    "human": 1.0,
+    "ai": 4.2,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 3.2,
+     "GPT-5 mini": 3.1,
+     "GPT-4o": 8.7,
+     "Llama 3 70B": 1.9
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 7.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 21.4,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "practical": {
+   "2024-25": {
+    "human": 1.8,
+    "ai": 8.9,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 14.0,
+     "GPT-5 mini": 15.5,
+     "GPT-4o": 5.2,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 27.1,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 35.7,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 35.7,
+     "GPT-6.1 Terra": 50.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 29.2
+    }
+   }
+  },
+  "matters": {
+   "2024-25": {
+    "human": 2.1,
+    "ai": 5.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 9.8,
+     "GPT-5 mini": 6.0,
+     "GPT-4o": 3.4,
+     "Llama 3 70B": 2.1
+    }
+   },
+   "late 2026": {
+    "human": 6.7,
+    "ai": 40.7,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 42.9,
+     "Claude Opus 5.5": 28.6,
+     "Claude Sonnet 5.5": 50.0,
+     "GPT-6.1 Terra": 57.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 41.7
+    }
+   }
+  },
+  "clearer": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 1.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 0.8,
+     "GPT-5 mini": 2.7,
+     "GPT-4o": 1.6,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 6.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 21.4,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "steady": {
+   "2024-25": {
+    "human": 1.6,
+    "ai": 5.9,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 3.8,
+     "GPT-5 mini": 10.0,
+     "GPT-4o": 7.5,
+     "Llama 3 70B": 2.6
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "surface (verb)": {
+   "2024-25": {
+    "human": 1.2,
+    "ai": 2.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 2.3,
+     "GPT-5 mini": 2.9,
+     "GPT-4o": 2.5,
+     "Llama 3 70B": 0.5
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 3.4,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 6.2
+    }
+   }
+  },
+  "journey (figurative)": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 1.5,
+     "Llama 3 70B": 0.5
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "valuable": {
+   "2024-25": {
+    "human": 1.7,
+    "ai": 6.2,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 11.5,
+     "GPT-5 mini": 2.3,
+     "GPT-4o": 4.6,
+     "Llama 3 70B": 6.3
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 5.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 21.4,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "insights": {
+   "2024-25": {
+    "human": 2.0,
+    "ai": 10.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 9.5,
+     "GPT-5 mini": 5.8,
+     "GPT-4o": 19.4,
+     "Llama 3 70B": 7.8
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "additionally": {
+   "2024-25": {
+    "human": 1.4,
+    "ai": 10.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 22.4,
+     "GPT-5 mini": 2.0,
+     "GPT-4o": 7.9,
+     "Llama 3 70B": 9.7
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "moreover": {
+   "2024-25": {
+    "human": 3.6,
+    "ai": 11.4,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 8.2,
+     "GPT-5 mini": 9.0,
+     "GPT-4o": 17.9,
+     "Llama 3 70B": 10.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "furthermore": {
+   "2024-25": {
+    "human": 4.7,
+    "ai": 18.1,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 34.5,
+     "GPT-5 mini": 2.2,
+     "GPT-4o": 14.3,
+     "Llama 3 70B": 21.4
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "notably": {
+   "2024-25": {
+    "human": 0.8,
+    "ai": 1.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.4,
+     "GPT-5 mini": 1.9,
+     "GPT-4o": 3.1,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "ultimately": {
+   "2024-25": {
+    "human": 1.9,
+    "ai": 9.0,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 8.1,
+     "GPT-5 mini": 8.0,
+     "GPT-4o": 12.5,
+     "Llama 3 70B": 7.5
+    }
+   },
+   "late 2026": {
+    "human": 7.8,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "in conclusion": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 7.7,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.4,
+     "GPT-5 mini": 0.9,
+     "GPT-4o": 11.4,
+     "Llama 3 70B": 18.2
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "overall,": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "however": {
+   "2024-25": {
+    "human": 26.1,
+    "ai": 20.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 25.7,
+     "GPT-5 mini": 11.7,
+     "GPT-4o": 20.3,
+     "Llama 3 70B": 24.7
+    }
+   },
+   "late 2026": {
+    "human": 23.3,
+    "ai": 3.4,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "utilize": {
+   "2024-25": {
+    "human": 2.3,
+    "ai": 3.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 5.8,
+     "GPT-5 mini": 0.6,
+     "GPT-4o": 4.8,
+     "Llama 3 70B": 1.3
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "harness": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 2.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 0.6,
+     "GPT-5 mini": 1.6,
+     "GPT-4o": 6.8,
+     "Llama 3 70B": 1.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "facilitate": {
+   "2024-25": {
+    "human": 2.3,
+    "ai": 9.8,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 15.5,
+     "GPT-5 mini": 6.8,
+     "GPT-4o": 13.2,
+     "Llama 3 70B": 3.6
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "dynamic": {
+   "2024-25": {
+    "human": 3.8,
+    "ai": 13.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 16.6,
+     "GPT-5 mini": 13.4,
+     "GPT-4o": 19.4,
+     "Llama 3 70B": 5.0
+    }
+   },
+   "late 2026": {
+    "human": 5.6,
+    "ai": 5.9,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "complexities": {
+   "2024-25": {
+    "human": 1.6,
+    "ai": 11.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 11.4,
+     "GPT-5 mini": 4.8,
+     "GPT-4o": 19.9,
+     "Llama 3 70B": 9.2
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 4.2,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "hum (noun)": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 1.3,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.2,
+     "GPT-5 mini": 0.6,
+     "GPT-4o": 3.1,
+     "Llama 3 70B": 1.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "the weight of": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 5.7,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 4.8,
+     "GPT-5 mini": 1.6,
+     "GPT-4o": 11.5,
+     "Llama 3 70B": 5.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "something else entirely": {
+   "2024-25": {
+    "human": 0.9,
+    "ai": 2.8,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 5.3,
+     "GPT-5 mini": 1.9,
+     "GPT-4o": 2.1,
+     "Llama 3 70B": 1.8
+    }
+   },
+   "late 2026": {
+    "human": 3.3,
+    "ai": 3.4,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "hold space": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "when it comes to": {
+   "2024-25": {
+    "human": 0.7,
+    "ai": 0.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.8,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 8.9,
+    "ai": 0.0,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "at its core": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.5,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "in order to": {
+   "2024-25": {
+    "human": 5.7,
+    "ai": 0.5,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 0.4,
+     "GPT-5 mini": 0.7,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 1.0
+    }
+   },
+   "late 2026": {
+    "human": 7.8,
+    "ai": 0.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "it's worth noting": {
+   "2024-25": {
+    "human": 0.6,
+    "ai": 0.3,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 3.3,
+    "ai": 6.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 21.4,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "in today's world": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 0.2
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "play a role": {
+   "2024-25": {
+    "human": 1.9,
+    "ai": 5.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 2.4,
+     "GPT-5 mini": 1.6,
+     "GPT-4o": 8.5,
+     "Llama 3 70B": 9.5
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "serves as": {
+   "2024-25": {
+    "human": 1.8,
+    "ai": 6.2,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 5.6,
+     "GPT-5 mini": 1.6,
+     "GPT-4o": 14.7,
+     "Llama 3 70B": 3.0
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "stands as": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 1.0,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.2,
+     "GPT-4o": 3.3,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "here's the thing": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.3,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.8,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.2
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "let's dive in": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.2,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.4,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 8.9,
+    "ai": 7.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 14.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "key takeaway": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 5.9,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "peace of mind": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.2,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.2,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "a sense of": {
+   "2024-25": {
+    "human": 0.8,
+    "ai": 6.9,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 1.4,
+     "GPT-5 mini": 1.3,
+     "GPT-4o": 8.0,
+     "Llama 3 70B": 16.7
+    }
+   },
+   "late 2026": {
+    "human": 3.3,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "a mix of": {
+   "2024-25": {
+    "human": 0.6,
+    "ai": 4.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 1.8,
+     "GPT-5 mini": 2.1,
+     "GPT-4o": 6.5,
+     "Llama 3 70B": 7.8
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "experts agree": {
+   "2024-25": {
+    "human": 0.6,
+    "ai": 1.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.2,
+     "GPT-5 mini": 2.2,
+     "GPT-4o": 1.2,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "studies show": {
+   "2024-25": {
+    "human": 0.9,
+    "ai": 1.3,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.5,
+     "GPT-5 mini": 1.6,
+     "GPT-4o": 1.6,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "despite challenges": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 1.2,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.2,
+     "GPT-4o": 1.3,
+     "Llama 3 70B": 3.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "rather than": {
+   "2024-25": {
+    "human": 4.6,
+    "ai": 14.2,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 21.5,
+     "GPT-5 mini": 18.2,
+     "GPT-4o": 11.8,
+     "Llama 3 70B": 5.0
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 38.1,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 35.7,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 21.4,
+     "Claude Sonnet 5.5": 35.7,
+     "GPT-6.1 Terra": 42.9,
+     "a mix of Claude 5.5 models and GPT-6.1": 45.8
+    }
+   }
+  },
+  "in other words": {
+   "2024-25": {
+    "human": 0.8,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.2,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 5.6,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "a reminder that": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 4.1,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 2.1,
+     "GPT-4o": 8.0,
+     "Llama 3 70B": 5.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 3.4,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 14.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "more than just": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 1.9,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 4.1,
+     "Llama 3 70B": 2.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "worth it/earns its": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "the good news": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "and that's": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 0.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.9,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 0.2,
+     "Llama 3 70B": 1.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 5.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "boring (as praise)": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 0.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 0.9,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.9
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 11.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 21.4,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 12.5
+    }
+   }
+  },
+  "you're not alone": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "reach for": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 1.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.1,
+     "GPT-5 mini": 1.0,
+     "GPT-4o": 1.6,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 5.6,
+    "ai": 13.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 21.4,
+     "Claude Sonnet 5.5": 21.4,
+     "GPT-6.1 Terra": 28.6,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "the real X": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.1,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 0.5
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 5.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 10.4
+    }
+   }
+  },
+  "no X, no Y": {
+   "2024-25": {
+    "human": 0.7,
+    "ai": 1.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.8,
+     "GPT-5 mini": 1.4,
+     "GPT-4o": 0.4,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 9.3,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 10.4
+    }
+   }
+  },
+  "peel back": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 6.7,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "oops": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.2,
+     "GPT-4o": 0.2,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "represents a": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 5.4,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 18.2,
+     "GPT-5 mini": 0.7,
+     "GPT-4o": 2.5,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "not merely": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 5.8,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 8.6,
+     "GPT-5 mini": 4.5,
+     "GPT-4o": 10.1,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "while simultaneously": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 1.5,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 4.4,
+     "GPT-5 mini": 0.5,
+     "GPT-4o": 0.9,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "there's something about": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 1.2,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 3.0,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 1.4,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "something far more": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.9,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "essential for": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 5.1,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 5.3,
+     "GPT-5 mini": 3.9,
+     "GPT-4o": 4.6,
+     "Llama 3 70B": 6.5
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "genuine": {
+   "2024-25": {
+    "human": 0.7,
+    "ai": 7.0,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 17.4,
+     "GPT-5 mini": 2.1,
+     "GPT-4o": 7.2,
+     "Llama 3 70B": 1.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "wrapping up": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 27.1,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Fable 5.2": 28.6,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 42.9,
+     "Claude Sonnet 5.5": 50.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 31.2
+    }
+   }
+  },
+  "in the comments": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 29.7,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 35.7,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 35.7,
+     "Claude Sonnet 5.5": 78.6,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 29.2
+    }
+   }
+  },
+  "you don't need a": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 14.4,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 28.6,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 12.5
+    }
+   }
+  },
+  "a useful": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 0.3,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.5,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 23.7,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 42.9,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 28.6,
+     "GPT-6.1 Terra": 57.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 16.7
+    }
+   }
+  },
+  "keeps": {
+   "2024-25": {
+    "human": 1.3,
+    "ai": 2.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 2.4,
+     "GPT-5 mini": 5.6,
+     "GPT-4o": 1.9,
+     "Llama 3 70B": 0.6
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 29.7,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 57.1,
+     "Claude Opus 5.5": 28.6,
+     "Claude Sonnet 5.5": 28.6,
+     "GPT-6.1 Terra": 14.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 31.2
+    }
+   }
+  },
+  "worth doing": {
+   "2024-25": {
+    "human": 1.2,
+    "ai": 1.9,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 2.4,
+     "GPT-5 mini": 1.5,
+     "GPT-4o": 1.9,
+     "Llama 3 70B": 1.6
+    }
+   },
+   "late 2026": {
+    "human": 3.3,
+    "ai": 30.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 57.1,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 28.6,
+     "Claude Sonnet 5.5": 42.9,
+     "GPT-6.1 Terra": 21.4,
+     "a mix of Claude 5.5 models and GPT-6.1": 22.9
+    }
+   }
+  },
+  "room for": {
+   "2024-25": {
+    "human": 0.6,
+    "ai": 1.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.2,
+     "GPT-5 mini": 1.5,
+     "GPT-4o": 1.8,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 10.2,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 35.7,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 21.4,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "nobody": {
+   "2024-25": {
+    "human": 3.2,
+    "ai": 1.6,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 3.4,
+     "GPT-5 mini": 2.2,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 18.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 28.6,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 21.4,
+     "Claude Sonnet 5.5": 35.7,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 16.7
+    }
+   }
+  },
+  "substantial": {
+   "2024-25": {
+    "human": 2.3,
+    "ai": 8.7,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 24.8,
+     "GPT-5 mini": 4.4,
+     "GPT-4o": 4.6,
+     "Llama 3 70B": 0.9
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "considerable": {
+   "2024-25": {
+    "human": 2.9,
+    "ai": 9.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 33.1,
+     "GPT-5 mini": 1.4,
+     "GPT-4o": 2.1,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "fundamental": {
+   "2024-25": {
+    "human": 1.9,
+    "ai": 7.8,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 22.3,
+     "GPT-5 mini": 1.4,
+     "GPT-4o": 5.1,
+     "Llama 3 70B": 2.4
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "particularly": {
+   "2024-25": {
+    "human": 6.4,
+    "ai": 17.4,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 34.2,
+     "GPT-5 mini": 8.7,
+     "GPT-4o": 13.8,
+     "Llama 3 70B": 12.9
+    }
+   },
+   "late 2026": {
+    "human": 8.9,
+    "ai": 2.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "increasingly": {
+   "2024-25": {
+    "human": 1.3,
+    "ai": 8.7,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 18.0,
+     "GPT-5 mini": 3.4,
+     "GPT-4o": 8.7,
+     "Llama 3 70B": 4.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "thereby": {
+   "2024-25": {
+    "human": 1.9,
+    "ai": 8.7,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 14.7,
+     "GPT-5 mini": 8.1,
+     "GPT-4o": 9.8,
+     "Llama 3 70B": 2.4
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "simultaneously": {
+   "2024-25": {
+    "human": 1.3,
+    "ai": 5.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 14.9,
+     "GPT-5 mini": 1.9,
+     "GPT-4o": 3.8,
+     "Llama 3 70B": 0.5
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "conversely": {
+   "2024-25": {
+    "human": 0.7,
+    "ai": 4.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 9.8,
+     "GPT-5 mini": 5.4,
+     "GPT-4o": 2.1,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "inherent": {
+   "2024-25": {
+    "human": 0.9,
+    "ai": 5.7,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 11.6,
+     "GPT-5 mini": 1.7,
+     "GPT-4o": 8.7,
+     "Llama 3 70B": 0.7
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "methodologies": {
+   "2024-25": {
+    "human": 0.9,
+    "ai": 5.4,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 12.7,
+     "GPT-5 mini": 1.9,
+     "GPT-4o": 6.3,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "frameworks": {
+   "2024-25": {
+    "human": 2.8,
+    "ai": 11.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 17.2,
+     "GPT-5 mini": 11.8,
+     "GPT-4o": 13.3,
+     "Llama 3 70B": 4.1
+    }
+   },
+   "late 2026": {
+    "human": 15.6,
+    "ai": 19.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 21.4,
+     "Claude Sonnet 5.5": 21.4,
+     "GPT-6.1 Terra": 28.6,
+     "a mix of Claude 5.5 models and GPT-6.1": 12.5
+    }
+   }
+  },
+  "trade-offs": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 1.8,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.4,
+     "GPT-5 mini": 5.0,
+     "GPT-4o": 0.4,
+     "Llama 3 70B": 0.4
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 13.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 14.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 14.6
+    }
+   }
+  },
+  "as though": {
+   "2024-25": {
+    "human": 2.3,
+    "ai": 5.9,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 10.0,
+     "GPT-5 mini": 5.1,
+     "GPT-4o": 7.1,
+     "Llama 3 70B": 1.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "seemed to": {
+   "2024-25": {
+    "human": 7.8,
+    "ai": 18.1,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 19.6,
+     "GPT-5 mini": 13.9,
+     "GPT-4o": 22.4,
+     "Llama 3 70B": 16.5
+    }
+   },
+   "late 2026": {
+    "human": 6.7,
+    "ai": 1.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "I found myself": {
+   "2024-25": {
+    "human": 1.4,
+    "ai": 6.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 11.0,
+     "GPT-5 mini": 2.0,
+     "GPT-4o": 10.0,
+     "Llama 3 70B": 3.6
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "the kind of": {
+   "2024-25": {
+    "human": 1.4,
+    "ai": 4.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 7.5,
+     "GPT-5 mini": 6.0,
+     "GPT-4o": 3.6,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 3.4,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "a kind of": {
+   "2024-25": {
+    "human": 2.0,
+    "ai": 3.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 3.7,
+     "GPT-5 mini": 5.1,
+     "GPT-4o": 2.8,
+     "Llama 3 70B": 0.5
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "careful consideration": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 1.7,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 4.3,
+     "GPT-5 mini": 0.5,
+     "GPT-4o": 0.8,
+     "Llama 3 70B": 1.2
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "small": {
+   "2024-25": {
+    "human": 15.3,
+    "ai": 24.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 18.6,
+     "GPT-5 mini": 45.8,
+     "GPT-4o": 20.3,
+     "Llama 3 70B": 14.7
+    }
+   },
+   "late 2026": {
+    "human": 16.7,
+    "ai": 78.8,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 64.3,
+     "GPT-6.1": 100.0,
+     "Claude Opus 5.5": 71.4,
+     "Claude Sonnet 5.5": 78.6,
+     "GPT-6.1 Terra": 78.6,
+     "a mix of Claude 5.5 models and GPT-6.1": 79.2
+    }
+   }
+  },
+  "meaningful": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 4.7,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 9.5,
+     "GPT-5 mini": 3.5,
+     "GPT-4o": 4.2,
+     "Llama 3 70B": 1.6
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 14.4,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 21.4,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 21.4,
+     "a mix of Claude 5.5 models and GPT-6.1": 12.5
+    }
+   }
+  },
+  "explicit": {
+   "2024-25": {
+    "human": 1.6,
+    "ai": 3.4,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 5.6,
+     "GPT-5 mini": 6.3,
+     "GPT-4o": 0.9,
+     "Llama 3 70B": 0.7
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 19.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 28.6,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 14.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 18.8
+    }
+   }
+  },
+  "or a second option": {
+   "2024-25": {
+    "human": 14.5,
+    "ai": 13.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 14.5,
+     "GPT-5 mini": 17.6,
+     "GPT-4o": 12.0,
+     "Llama 3 70B": 8.0
+    }
+   },
+   "late 2026": {
+    "human": 35.6,
+    "ai": 63.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 57.1,
+     "GPT-6.1": 50.0,
+     "Claude Opus 5.5": 71.4,
+     "Claude Sonnet 5.5": 71.4,
+     "GPT-6.1 Terra": 57.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 66.7
+    }
+   }
+  },
+  "a few": {
+   "2024-25": {
+    "human": 14.5,
+    "ai": 7.1,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 5.0,
+     "GPT-5 mini": 9.2,
+     "GPT-4o": 5.2,
+     "Llama 3 70B": 9.2
+    }
+   },
+   "late 2026": {
+    "human": 48.9,
+    "ai": 61.9,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 57.1,
+     "GPT-6.1": 50.0,
+     "Claude Opus 5.5": 85.7,
+     "Claude Sonnet 5.5": 78.6,
+     "GPT-6.1 Terra": 35.7,
+     "a mix of Claude 5.5 models and GPT-6.1": 62.5
+    }
+   }
+  },
+  "a lot of": {
+   "2024-25": {
+    "human": 5.9,
+    "ai": 1.2,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 0.9,
+     "GPT-5 mini": 1.6,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 2.1
+    }
+   },
+   "late 2026": {
+    "human": 42.2,
+    "ai": 18.6,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 42.9,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 18.8
+    }
+   }
+  },
+  "very": {
+   "2024-25": {
+    "human": 34.3,
+    "ai": 16.2,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 17.0,
+     "GPT-5 mini": 16.8,
+     "GPT-4o": 16.9,
+     "Llama 3 70B": 14.0
+    }
+   },
+   "late 2026": {
+    "human": 37.8,
+    "ai": 11.0,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 16.7
+    }
+   }
+  },
+  "really": {
+   "2024-25": {
+    "human": 18.7,
+    "ai": 7.4,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 13.2,
+     "GPT-5 mini": 4.4,
+     "GPT-4o": 3.8,
+     "Llama 3 70B": 8.2
+    }
+   },
+   "late 2026": {
+    "human": 35.6,
+    "ai": 10.2,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "just": {
+   "2024-25": {
+    "human": 40.3,
+    "ai": 32.9,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 26.1,
+     "GPT-5 mini": 16.8,
+     "GPT-4o": 46.8,
+     "Llama 3 70B": 41.9
+    }
+   },
+   "late 2026": {
+    "human": 76.7,
+    "ai": 53.4,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 35.7,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 64.3,
+     "Claude Sonnet 5.5": 78.6,
+     "GPT-6.1 Terra": 57.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 54.2
+    }
+   }
+  },
+  "I think": {
+   "2024-25": {
+    "human": 12.4,
+    "ai": 6.2,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 8.3,
+     "GPT-5 mini": 4.5,
+     "GPT-4o": 2.8,
+     "Llama 3 70B": 9.1
+    }
+   },
+   "late 2026": {
+    "human": 22.2,
+    "ai": 6.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 6.2
+    }
+   }
+  },
+  "basically": {
+   "2024-25": {
+    "human": 1.6,
+    "ai": 0.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 2.3,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.2
+    }
+   },
+   "late 2026": {
+    "human": 5.6,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "pretty": {
+   "2024-25": {
+    "human": 9.0,
+    "ai": 2.9,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 4.8,
+     "GPT-5 mini": 2.3,
+     "GPT-4o": 1.3,
+     "Llama 3 70B": 3.2
+    }
+   },
+   "late 2026": {
+    "human": 28.9,
+    "ai": 0.0,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "of course": {
+   "2024-25": {
+    "human": 9.2,
+    "ai": 5.0,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 2.4,
+     "GPT-5 mini": 5.3,
+     "GPT-4o": 3.8,
+     "Llama 3 70B": 8.7
+    }
+   },
+   "late 2026": {
+    "human": 15.6,
+    "ai": 1.7,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "as well": {
+   "2024-25": {
+    "human": 13.2,
+    "ai": 5.5,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 4.3,
+     "GPT-5 mini": 5.1,
+     "GPT-4o": 3.4,
+     "Llama 3 70B": 9.0
+    }
+   },
+   "late 2026": {
+    "human": 35.6,
+    "ai": 7.6,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 21.4,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "in fact": {
+   "2024-25": {
+    "human": 4.6,
+    "ai": 0.8,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 0.9,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 0.3,
+     "Llama 3 70B": 1.4
+    }
+   },
+   "late 2026": {
+    "human": 13.3,
+    "ai": 0.8,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "so that": {
+   "2024-25": {
+    "human": 6.3,
+    "ai": 1.6,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 0.7,
+     "GPT-5 mini": 4.3,
+     "GPT-4o": 0.5,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 20.0,
+    "ai": 5.1,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 6.2
+    }
+   }
+  },
+  "which means": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 0.3,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.9,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 6.7,
+    "ai": 2.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "for example": {
+   "2024-25": {
+    "human": 6.5,
+    "ai": 6.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.0,
+     "GPT-5 mini": 6.4,
+     "GPT-4o": 4.6,
+     "Llama 3 70B": 12.4
+    }
+   },
+   "late 2026": {
+    "human": 26.7,
+    "ai": 21.2,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 28.6,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 57.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 10.4
+    }
+   }
+  },
+  "hope this helps": {
+   "2024-25": {
+    "human": 0.8,
+    "ai": 0.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 0.4,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 5.6,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "in this post": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 25.6,
+    "ai": 21.2,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 28.6,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 28.6,
+     "Claude Sonnet 5.5": 14.3,
+     "GPT-6.1 Terra": 35.7,
+     "a mix of Claude 5.5 models and GPT-6.1": 16.7
+    }
+   }
+  },
+  "in summary": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 0.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 1.0,
+     "GPT-4o": 2.1,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "feel free": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 6.7,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "great question": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "therefore": {
+   "2024-25": {
+    "human": 9.0,
+    "ai": 7.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 9.7,
+     "GPT-5 mini": 14.6,
+     "GPT-4o": 4.2,
+     "Llama 3 70B": 2.8
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 2.5,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "thus": {
+   "2024-25": {
+    "human": 10.9,
+    "ai": 8.0,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 5.8,
+     "GPT-5 mini": 7.5,
+     "GPT-4o": 18.2,
+     "Llama 3 70B": 0.5
+    }
+   },
+   "late 2026": {
+    "human": 6.7,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "etc": {
+   "2024-25": {
+    "human": 2.9,
+    "ai": 0.1,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 12.2,
+    "ai": 0.8,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "needless to say": {
+   "2024-25": {
+    "human": 0.4,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "at the end of the day": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "firstly": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "consequently": {
+   "2024-25": {
+    "human": 1.8,
+    "ai": 4.1,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 10.3,
+     "GPT-5 mini": 2.9,
+     "GPT-4o": 3.1,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "indeed": {
+   "2024-25": {
+    "human": 8.6,
+    "ai": 6.3,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 7.3,
+     "GPT-5 mini": 4.0,
+     "GPT-4o": 10.7,
+     "Llama 3 70B": 3.1
+    }
+   },
+   "late 2026": {
+    "human": 4.4,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "essentially": {
+   "2024-25": {
+    "human": 0.8,
+    "ai": 0.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 1.9,
+     "GPT-5 mini": 0.6,
+     "GPT-4o": 0.4,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 10.0,
+    "ai": 1.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "perhaps": {
+   "2024-25": {
+    "human": 8.1,
+    "ai": 15.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 22.4,
+     "GPT-5 mini": 11.2,
+     "GPT-4o": 25.6,
+     "Llama 3 70B": 3.1
+    }
+   },
+   "late 2026": {
+    "human": 5.6,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "arguably": {
+   "2024-25": {
+    "human": 0.8,
+    "ai": 0.2,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.3,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.4,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "significant": {
+   "2024-25": {
+    "human": 9.7,
+    "ai": 19.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 28.2,
+     "GPT-5 mini": 5.0,
+     "GPT-4o": 22.5,
+     "Llama 3 70B": 21.5
+    }
+   },
+   "late 2026": {
+    "human": 8.9,
+    "ai": 1.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "various": {
+   "2024-25": {
+    "human": 7.5,
+    "ai": 10.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 17.2,
+     "GPT-5 mini": 1.4,
+     "GPT-4o": 12.2,
+     "Llama 3 70B": 9.2
+    }
+   },
+   "late 2026": {
+    "human": 10.0,
+    "ai": 0.0,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "myriad/plethora": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 1.4,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 5.5,
+     "Llama 3 70B": 0.2
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "unwavering": {
+   "2024-25": {
+    "human": 0.2,
+    "ai": 3.2,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.1,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 9.8,
+     "Llama 3 70B": 1.5
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "whispered": {
+   "2024-25": {
+    "human": 2.8,
+    "ai": 14.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 4.9,
+     "GPT-5 mini": 11.1,
+     "GPT-4o": 31.2,
+     "Llama 3 70B": 11.2
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "shadows": {
+   "2024-25": {
+    "human": 2.6,
+    "ai": 13.3,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 7.6,
+     "GPT-5 mini": 9.0,
+     "GPT-4o": 29.5,
+     "Llama 3 70B": 7.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "unspoken": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 3.2,
+    "verdict": "knockout",
+    "writers": {
+     "Claude Haiku 4.5": 1.3,
+     "GPT-5 mini": 0.4,
+     "GPT-4o": 10.3,
+     "Llama 3 70B": 0.6
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "Elara/Sarah Chen": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "that said": {
+   "2024-25": {
+    "human": 0.5,
+    "ai": 0.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.2,
+     "GPT-5 mini": 1.3,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.3
+    }
+   },
+   "late 2026": {
+    "human": 8.9,
+    "ai": 0.0,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "not just X, Y": {
+   "2024-25": {
+    "human": 3.3,
+    "ai": 6.9,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 5.4,
+     "GPT-5 mini": 2.6,
+     "GPT-4o": 12.8,
+     "Llama 3 70B": 6.8
+    }
+   },
+   "late 2026": {
+    "human": 3.3,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "not only but": {
+   "2024-25": {
+    "human": 3.9,
+    "ai": 10.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 5.5,
+     "GPT-5 mini": 6.8,
+     "GPT-4o": 27.5,
+     "Llama 3 70B": 2.2
+    }
+   },
+   "late 2026": {
+    "human": 3.3,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "it's not X, it's Y": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 0.5,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.7,
+     "GPT-4o": 0.2,
+     "Llama 3 70B": 0.8
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "not X but Y": {
+   "2024-25": {
+    "human": 6.9,
+    "ai": 12.4,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 10.0,
+     "GPT-5 mini": 8.8,
+     "GPT-4o": 17.8,
+     "Llama 3 70B": 13.0
+    }
+   },
+   "late 2026": {
+    "human": 13.3,
+    "ai": 5.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 4.2
+    }
+   }
+  },
+  "-ing tail (importance)": {
+   "2024-25": {
+    "human": 6.5,
+    "ai": 28.8,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 25.3,
+     "GPT-5 mini": 14.6,
+     "GPT-4o": 51.9,
+     "Llama 3 70B": 23.4
+    }
+   },
+   "late 2026": {
+    "human": 7.8,
+    "ai": 6.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "-ing tail (strict list)": {
+   "2024-25": {
+    "human": 0.9,
+    "ai": 10.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 5.5,
+     "GPT-5 mini": 4.2,
+     "GPT-4o": 28.4,
+     "Llama 3 70B": 3.8
+    }
+   },
+   "late 2026": {
+    "human": 1.1,
+    "ai": 0.8,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "em dash": {
+   "2024-25": {
+    "human": 24.3,
+    "ai": 25.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 38.4,
+     "GPT-5 mini": 62.8,
+     "GPT-4o": 0.7,
+     "Llama 3 70B": 0.5
+    }
+   },
+   "late 2026": {
+    "human": 22.2,
+    "ai": 18.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 42.9,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 42.9,
+     "a mix of Claude 5.5 models and GPT-6.1": 18.8
+    }
+   }
+  },
+  "semicolon": {
+   "2024-25": {
+    "human": 48.0,
+    "ai": 37.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 21.3,
+     "GPT-5 mini": 77.8,
+     "GPT-4o": 39.2,
+     "Llama 3 70B": 13.0
+    }
+   },
+   "late 2026": {
+    "human": 37.8,
+    "ai": 39.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 35.7,
+     "GPT-6.1": 57.1,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 28.6,
+     "GPT-6.1 Terra": 85.7,
+     "a mix of Claude 5.5 models and GPT-6.1": 31.2
+    }
+   }
+  },
+  "colon mid-sentence": {
+   "2024-25": {
+    "human": 14.7,
+    "ai": 25.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 12.1,
+     "GPT-5 mini": 53.9,
+     "GPT-4o": 20.7,
+     "Llama 3 70B": 13.5
+    }
+   },
+   "late 2026": {
+    "human": 51.1,
+    "ai": 89.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 92.9,
+     "GPT-6.1": 85.7,
+     "Claude Opus 5.5": 85.7,
+     "Claude Sonnet 5.5": 85.7,
+     "GPT-6.1 Terra": 92.9,
+     "a mix of Claude 5.5 models and GPT-6.1": 89.6
+    }
+   }
+  },
+  "list of three": {
+   "2024-25": {
+    "human": 20.1,
+    "ai": 37.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 30.5,
+     "GPT-5 mini": 30.2,
+     "GPT-4o": 49.7,
+     "Llama 3 70B": 39.9
+    }
+   },
+   "late 2026": {
+    "human": 44.4,
+    "ai": 78.0,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 71.4,
+     "GPT-6.1": 71.4,
+     "Claude Opus 5.5": 78.6,
+     "Claude Sonnet 5.5": 78.6,
+     "GPT-6.1 Terra": 78.6,
+     "a mix of Claude 5.5 models and GPT-6.1": 81.2
+    }
+   }
+  },
+  "list of three, no comma": {
+   "2024-25": {
+    "human": 35.4,
+    "ai": 27.5,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 13.7,
+     "GPT-5 mini": 49.7,
+     "GPT-4o": 28.8,
+     "Llama 3 70B": 17.9
+    }
+   },
+   "late 2026": {
+    "human": 20.0,
+    "ai": 13.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 21.4,
+     "Claude Sonnet 5.5": 21.4,
+     "GPT-6.1 Terra": 14.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "ellipsis": {
+   "2024-25": {
+    "human": 13.2,
+    "ai": 8.3,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 3.5,
+     "GPT-5 mini": 3.7,
+     "GPT-4o": 4.9,
+     "Llama 3 70B": 21.2
+    }
+   },
+   "late 2026": {
+    "human": 38.9,
+    "ai": 4.2,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 8.3
+    }
+   }
+  },
+  "exclamation": {
+   "2024-25": {
+    "human": 28.1,
+    "ai": 10.5,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 8.1,
+     "GPT-5 mini": 10.3,
+     "GPT-4o": 9.4,
+     "Llama 3 70B": 14.2
+    }
+   },
+   "late 2026": {
+    "human": 90.0,
+    "ai": 27.1,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 21.4,
+     "Claude Opus 5.5": 57.1,
+     "Claude Sonnet 5.5": 21.4,
+     "GPT-6.1 Terra": 14.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 29.2
+    }
+   }
+  },
+  "question": {
+   "2024-25": {
+    "human": 38.8,
+    "ai": 32.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 30.0,
+     "GPT-5 mini": 28.5,
+     "GPT-4o": 34.0,
+     "Llama 3 70B": 38.3
+    }
+   },
+   "late 2026": {
+    "human": 70.0,
+    "ai": 77.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 64.3,
+     "GPT-6.1": 78.6,
+     "Claude Opus 5.5": 78.6,
+     "Claude Sonnet 5.5": 100.0,
+     "GPT-6.1 Terra": 71.4,
+     "a mix of Claude 5.5 models and GPT-6.1": 75.0
+    }
+   }
+  },
+  "question then short answer": {
+   "2024-25": {
+    "human": 4.5,
+    "ai": 3.2,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 3.1,
+     "GPT-5 mini": 4.1,
+     "GPT-4o": 2.0,
+     "Llama 3 70B": 3.7
+    }
+   },
+   "late 2026": {
+    "human": 12.2,
+    "ai": 10.2,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 7.1,
+     "Claude Sonnet 5.5": 21.4,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 10.4
+    }
+   }
+  },
+  "curly quotes": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 8.9,
+    "ai": 20.3,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 64.3,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 64.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 12.5
+    }
+   }
+  },
+  "contractions": {
+   "2024-25": {
+    "human": 77.1,
+    "ai": 76.4,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 64.3,
+     "GPT-5 mini": 72.9,
+     "GPT-4o": 87.3,
+     "Llama 3 70B": 81.3
+    }
+   },
+   "late 2026": {
+    "human": 100.0,
+    "ai": 99.2,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 100.0,
+     "GPT-6.1": 100.0,
+     "Claude Opus 5.5": 100.0,
+     "Claude Sonnet 5.5": 100.0,
+     "GPT-6.1 Terra": 100.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 97.9
+    }
+   }
+  },
+  "starts with And/But": {
+   "2024-25": {
+    "human": 47.7,
+    "ai": 37.0,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 32.5,
+     "GPT-5 mini": 32.4,
+     "GPT-4o": 32.7,
+     "Llama 3 70B": 50.5
+    }
+   },
+   "late 2026": {
+    "human": 60.0,
+    "ai": 45.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 57.1,
+     "GPT-6.1": 35.7,
+     "Claude Opus 5.5": 50.0,
+     "Claude Sonnet 5.5": 50.0,
+     "GPT-6.1 Terra": 42.9,
+     "a mix of Claude 5.5 models and GPT-6.1": 43.8
+    }
+   }
+  },
+  "from X to Y": {
+   "2024-25": {
+    "human": 0.5,
+    "ai": 0.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.6,
+     "GPT-5 mini": 0.6,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 1.1
+    }
+   },
+   "late 2026": {
+    "human": 2.2,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 7.1,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "whether you're X or Y": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.2,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.5,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 7.1,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "as if/like simile": {
+   "2024-25": {
+    "human": 17.0,
+    "ai": 33.5,
+    "verdict": "points",
+    "writers": {
+     "Claude Haiku 4.5": 24.7,
+     "GPT-5 mini": 42.3,
+     "GPT-4o": 38.9,
+     "Llama 3 70B": 28.0
+    }
+   },
+   "late 2026": {
+    "human": 18.9,
+    "ai": 28.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 21.4,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 35.7,
+     "Claude Sonnet 5.5": 28.6,
+     "GPT-6.1 Terra": 28.6,
+     "a mix of Claude 5.5 models and GPT-6.1": 29.2
+    }
+   }
+  },
+  "emoji": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 41.1,
+    "ai": 16.1,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 50.0,
+     "Claude Sonnet 5.5": 7.1,
+     "GPT-6.1 Terra": 14.3,
+     "a mix of Claude 5.5 models and GPT-6.1": 14.6
+    }
+   }
+  },
+  "bold label:": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 7.8,
+    "ai": 60.2,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 78.6,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 71.4,
+     "Claude Sonnet 5.5": 78.6,
+     "GPT-6.1 Terra": 21.4,
+     "a mix of Claude 5.5 models and GPT-6.1": 72.9
+    }
+   }
+  },
+  "parenthesis": {
+   "2024-25": {
+    "human": 53.9,
+    "ai": 24.4,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Haiku 4.5": 18.7,
+     "GPT-5 mini": 33.9,
+     "GPT-4o": 20.4,
+     "Llama 3 70B": 24.8
+    }
+   },
+   "late 2026": {
+    "human": 84.4,
+    "ai": 58.5,
+    "verdict": "acquitted",
+    "writers": {
+     "Claude Fable 5.2": 64.3,
+     "GPT-6.1": 14.3,
+     "Claude Opus 5.5": 92.9,
+     "Claude Sonnet 5.5": 71.4,
+     "GPT-6.1 Terra": 21.4,
+     "a mix of Claude 5.5 models and GPT-6.1": 66.7
+    }
+   }
+  },
+  "tricolon fragments": {
+   "2024-25": {
+    "human": 0.6,
+    "ai": 0.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Haiku 4.5": 0.9,
+     "GPT-5 mini": 1.6,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.2
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 1.7,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 7.1,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 2.1
+    }
+   }
+  },
+  "rhetorical 'The result?'": {
+   "2024-25": {
+    "human": 0.3,
+    "ai": 0.2,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.3,
+     "GPT-4o": 0.2,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "one-line closer": {
+   "2024-25": {
+    "human": 0.1,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Fable 5.2": 0.0,
+     "GPT-6.1": 0.0,
+     "Claude Opus 5.5": 0.0,
+     "Claude Sonnet 5.5": 0.0,
+     "GPT-6.1 Terra": 0.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 0.0
+    }
+   }
+  },
+  "title case heading": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 16.7,
+    "ai": 34.7,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 21.4,
+     "Claude Opus 5.5": 50.0,
+     "Claude Sonnet 5.5": 35.7,
+     "GPT-6.1 Terra": 28.6,
+     "a mix of Claude 5.5 models and GPT-6.1": 41.7
+    }
+   }
+  },
+  "numbered heading": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 3.3,
+    "ai": 35.6,
+    "verdict": "points",
+    "writers": {
+     "Claude Fable 5.2": 57.1,
+     "GPT-6.1": 28.6,
+     "Claude Opus 5.5": 57.1,
+     "Claude Sonnet 5.5": 35.7,
+     "GPT-6.1 Terra": 28.6,
+     "a mix of Claude 5.5 models and GPT-6.1": 27.1
+    }
+   }
+  },
+  "heading that asks": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.0,
+     "Llama 3 70B": 0.0
+    }
+   },
+   "late 2026": {
+    "human": 27.8,
+    "ai": 24.6,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 14.3,
+     "GPT-6.1": 21.4,
+     "Claude Opus 5.5": 14.3,
+     "Claude Sonnet 5.5": 28.6,
+     "GPT-6.1 Terra": 42.9,
+     "a mix of Claude 5.5 models and GPT-6.1": 25.0
+    }
+   }
+  },
+  "bold phrase": {
+   "2024-25": {
+    "human": 0.5,
+    "ai": 0.1,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.1,
+     "GPT-5 mini": 0.1,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.2
+    }
+   },
+   "late 2026": {
+    "human": 45.6,
+    "ai": 88.1,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 92.9,
+     "GPT-6.1": 57.1,
+     "Claude Opus 5.5": 100.0,
+     "Claude Sonnet 5.5": 100.0,
+     "GPT-6.1 Terra": 92.9,
+     "a mix of Claude 5.5 models and GPT-6.1": 87.5
+    }
+   }
+  },
+  "bullet": {
+   "2024-25": {
+    "human": 0.0,
+    "ai": 0.0,
+    "verdict": "no show",
+    "writers": {
+     "Claude Haiku 4.5": 0.0,
+     "GPT-5 mini": 0.0,
+     "GPT-4o": 0.1,
+     "Llama 3 70B": 0.1
+    }
+   },
+   "late 2026": {
+    "human": 43.3,
+    "ai": 78.8,
+    "verdict": "draw",
+    "writers": {
+     "Claude Fable 5.2": 92.9,
+     "GPT-6.1": 42.9,
+     "Claude Opus 5.5": 85.7,
+     "Claude Sonnet 5.5": 92.9,
+     "GPT-6.1 Terra": 50.0,
+     "a mix of Claude 5.5 models and GPT-6.1": 87.5
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "slopkos",
+  "version": "1.0.0",
+  "description": "Knocks AI slop out of finished words and pages, and shows the proof for every sign.",
+  "author": { "name": "LexusSRC", "url": "https://github.com/LexusSRC" },
+  "homepage": "https://github.com/LexusSRC/slopkos",
+  "license": "MIT",
+  "keywords": ["writing", "ai-slop", "editing", "copy", "design"]
+}

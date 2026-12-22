@@ -1,0 +1,12 @@
+{
+  "name": "slopkos",
+  "description": "The slopkos skill: knocks out AI slop and shows the proof.",
+  "owner": { "name": "LexusSRC" },
+  "plugins": [
+    {
+      "name": "slopkos",
+      "source": "./",
+      "description": "Knocks AI slop out of finished words and pages, and shows the proof for every sign."
+    }
+  ]
+}
