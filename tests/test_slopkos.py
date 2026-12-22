@@ -40,6 +40,12 @@ class Slopkos(unittest.TestCase):
         text = "---\ntitle: delve\n---\nRun `delve` first.\n\n```\ntapestry\n```\n\nSee [the docs](https://a.com/tapestry).\n"
         self.assertEqual(self.run_it(self.file("a.md", text))[0], 0)
 
+    def test_html_tags_inside_markdown_are_skipped(self):
+        text = '<img src="a.svg"\n  alt="tapestry">\n\n<b>delve</b>\n'
+        out = self.run_it(self.file("a.md", text))[1]
+        self.assertNotIn("tapestry", out)
+        self.assertRegex(out, 'line 4: "delve"')
+
     def test_buttons_alt_text_and_scripts_in_html(self):
         page = '<p>Bikes</p><button><b>Learn more</b></button><img alt="A vibrant shop"><script>"tapestry"</script><button>Book a repair</button>'
         out = self.run_it(self.file("a.html", page))[1]

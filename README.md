@@ -1,6 +1,9 @@
-# slopkos
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="slopkos. Red words like tapestry, delve and rather than lie in a heap on the floor. Very, really and an exclamation mark are still standing." width="100%">
+</picture>
 
-Knocks AI slop out of your writing, and shows the proof for every sign.
+**Knocks AI slop out of your writing, and shows the proof for every sign.** The red words lost: AI leans on them. The blue ones are still standing, because people use them more.
 
 Most AI slop lists are somebody's opinion. Here, every word and habit had to fight for its place: 1,685 texts by people against 6,498 by AI. If AI didn't use a sign more than people did, it's not on the list.
 
@@ -14,26 +17,31 @@ post.md
 
 ## What the fights showed
 
-**The famous words are old news.** `delve`, `tapestry` and `robust` didn't show up once in 118 blog posts by late 2026 models. Those models have new habits:
+### The famous words are old news
 
-| In 100 blog posts | AI | People |
-|---|---:|---:|
-| Lists where every item starts with a bold label | 60 | 8 |
-| `rather than` | 38 | 4 |
-| `wrapping up` | 27 | 0 |
-| `practical` | 27 | 0 |
-| `a useful` | 24 | 0 |
+`delve`, `tapestry` and `robust` didn't show up once in 118 blog posts by late 2026 models. Those models have new habits:
 
-**Some signs got blamed for nothing.** People use these more than AI does, so slopkos never flags them:
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/new-habits-dark.svg">
+  <img src="assets/new-habits-light.svg" alt="Out of 100 blog posts. Bold list labels: AI 60, people 8. Rather than: AI 38, people 4. Wrapping up: AI 27, people 0. Practical: AI 27, people 0. A useful: AI 24, people 0." width="100%">
+</picture>
 
-| In 100 texts | AI | People |
-|---|---:|---:|
-| `very` | 16 | 34 |
-| Exclamation marks | 11 | 28 |
-| `really` | 7 | 19 |
-| `in order to` | 0.5 | 6 |
+How many blog posts in 100 have it. "Bold list labels" means list items that start with a bold label.
 
-**The em dash is a draw:** 26 in 100 for AI and 24 for people. It depends on the model. GPT-5 mini used it in 63 texts and GPT-4o in fewer than 1.
+### Some signs got blamed for nothing
+
+People use these more than AI does, so slopkos never flags them:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/acquitted-dark.svg">
+  <img src="assets/acquitted-light.svg" alt="Out of 100 texts. Very: AI 16, people 34. Exclamation marks: AI 11, people 28. Really: AI 7, people 19. A lot of: AI 1, people 6. In order to: AI 0.5, people 6." width="100%">
+</picture>
+
+How many texts in 100 have it.
+
+### The em dash is a draw
+
+AI used it in 26 of 100 texts and people in 24. It depends on the model. GPT-5 mini used it in 63 texts and GPT-4o in fewer than 1.
 
 All the numbers are in [RESULTS.md](RESULTS.md).
 
@@ -121,4 +129,4 @@ Think a sign is missing? Add it to [signs.json](skills/slopkos/scripts/signs.jso
 
 None of their texts are in this repo, only the counts.
 
-MIT license.
+The banner is set in [Bebas Neue](https://github.com/dharmatype/Bebas-Neue) and the charts in Montserrat, both free under the Open Font License. The code is under the [MIT license](LICENSE).

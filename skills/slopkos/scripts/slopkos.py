@@ -161,7 +161,8 @@ def plain(raw):
     raw = re.sub(r"```.*?(?:```|\Z)|~~~.*?~~~|<!--.*?-->|\{%.*?%\}", blank, raw, flags=re.S)
     raw = re.sub(r"`[^`\n]+`", "CODE", raw)
     raw = re.sub(r"!\[[^\]\n]*\]\([^)\n]*\)|~~[^~\n]*~~", "", raw)
-    return re.sub(r"\[([^\]\n]*)\]\([^)\n]*\)", r"\1", raw)
+    raw = re.sub(r"\[([^\]\n]*)\]\([^)\n]*\)", r"\1", raw)
+    return re.sub(r"</?[a-zA-Z][^<>]*>", blank, raw)  # HTML tags inside markdown
 
 
 def pieces_of(text):
