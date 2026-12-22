@@ -1,7 +1,7 @@
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" alt="slopkos. Red words like tapestry, delve and rather than lie in a heap on the floor. Very, really and an exclamation mark are still standing." width="100%">
-</picture>
+</picture></p>
 
 **Knocks AI slop out of your writing, and shows the proof for every sign.** The red words lost: AI leans on them. The blue ones are still standing, because people use them more.
 
@@ -21,10 +21,10 @@ post.md
 
 `delve`, `tapestry` and `robust` didn't show up once in 118 blog posts by late 2026 models. Those models have new habits:
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/new-habits-dark.svg">
   <img src="assets/new-habits-light.svg" alt="Out of 100 blog posts. Bold list labels: AI 60, people 8. Rather than: AI 38, people 4. Wrapping up: AI 27, people 0. Practical: AI 27, people 0. A useful: AI 24, people 0." width="100%">
-</picture>
+</picture></p>
 
 How many blog posts in 100 have it. "Bold list labels" means list items that start with a bold label.
 
@@ -32,10 +32,10 @@ How many blog posts in 100 have it. "Bold list labels" means list items that sta
 
 People use these more than AI does, so slopkos never flags them:
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/acquitted-dark.svg">
   <img src="assets/acquitted-light.svg" alt="Out of 100 texts. Very: AI 16, people 34. Exclamation marks: AI 11, people 28. Really: AI 7, people 19. A lot of: AI 1, people 6. In order to: AI 0.5, people 6." width="100%">
-</picture>
+</picture></p>
 
 How many texts in 100 have it.
 
