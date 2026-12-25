@@ -1,4 +1,4 @@
-"""Gets the texts for the fights and puts them in bench/data/. About 7 minutes, because dev.to is slow on purpose.
+"""Gets the test texts and puts them in bench/data/. About 7 minutes, because dev.to is slow on purpose.
 
 python bench/fetch.py
 
@@ -20,14 +20,14 @@ DATA = Path(__file__).resolve().parent / "data"
 ROWS = "https://datasets-server.huggingface.co/rows?dataset=browndw%2Fhuman-ai-parallel-corpus-2&config=default&split=train&offset={}&length=100"
 QUIRON = "illien-dev/quiron"
 DOCS = 8290  # texts per writer. The writers sit one after another in the dataset.
-FIGHTERS = {5: "human", 6: "claude-haiku-4.5", 13: "gpt-5-mini", 11: "gpt-4o", 0: "llama-3-70b"}
+WRITERS = {5: "human", 6: "claude-haiku-4.5", 13: "gpt-5-mini", 11: "gpt-4o", 0: "llama-3-70b"}
 UNSEEN = {5: "human", 6: "claude-haiku-4.5", 13: "gpt-5-mini", 7: "gemma-2-27b", 12: "gpt-4o-mini"}
 
 
 def get(url, tries=7):
     for t in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "slopkos-bench/1.0"}), timeout=30) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "overused-bench/1.0"}), timeout=30) as r:
                 return r.read().decode("utf-8")
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -58,7 +58,7 @@ def corpus(writers, pages):
 
 def main():
     pages = [int(i * (DOCS - 100) / 23) for i in range(24)]
-    save("pairs.json", corpus(FIGHTERS, pages))
+    save("pairs.json", corpus(WRITERS, pages))
     save("holdout.json", corpus(UNSEEN, [p + 180 for p in pages[1:22:2]]))
 
     tree = json.loads(get(f"https://api.github.com/repos/{QUIRON}/git/trees/HEAD?recursive=1"))["tree"]

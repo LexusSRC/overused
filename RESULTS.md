@@ -1,14 +1,51 @@
 # Results
 
-Made by `python bench/fight.py`. Don't edit it by hand.
+Made by `python bench/compare.py`. Don't edit it by hand.
 
-Each number is how many texts in 100 have the sign at least once. [The README](README.md#how-the-fights-work) says how the fights work and where they fall short.
+Each number is how many texts in 100 have the sign at least once.
+
+## How the test works
+
+- **2024-25:** people wrote 1,595 texts of about 500 words each: articles, news, blogs and fiction. Four AI models got the start of each one and wrote what came next.
+- **Late 2026:** 90 blog posts from before ChatGPT, against 118 posts that newer models wrote from the same titles.
+- It counts how many texts have a sign, so one odd text can't decide a result.
+- Every count runs on two halves of the texts, and the gap has to show up in both.
+
+Where it falls short:
+
+- The late 2026 part is small, and all of it is blog posts about programming.
+- There are no web pages or ads in the texts. The rules for buttons, hype and empty claims rest on taste, and the checker marks them `STYLE`.
+- The fiction by people is old, so some fiction words may only be old-fashioned.
+- English only.
+
+## How often it's wrong
+
+Tried on 698 matching sets of texts that weren't used to pick the signs, with two AI models it had never seen, and on 229 other texts by late 2026 models. This table comes from `python bench/false_alarms.py`.
+
+| In 100 texts | At least one overused word | A pile-up of everyday words |
+|---|---:|---:|
+| **People** | **9** | **5** |
+| Claude Haiku 4.5 | 63 | 69 |
+| GPT-5 mini | 32 | 22 |
+| Gemma 2 27B (never seen before) | 66 | 39 |
+| GPT-4o mini (never seen before) | 93 | 61 |
+| Late 2026 READMEs | 27 | 7 |
+| Late 2026 emails | 14 | 13 |
+| Late 2026 stories | 12 | 0 |
+
+## Run it yourself
+
+```bash
+python bench/fetch.py          # gets the texts, about 7 minutes
+python bench/compare.py        # counts every sign again
+python bench/false_alarms.py   # how often it's wrong
+```
 
 ## late 2026
 
 90 texts by people and 118 by AI: Claude Fable 5.2 (14), GPT-6.1 (14), Claude Opus 5.5 (14), Claude Sonnet 5.5 (14), GPT-6.1 Terra (14), a mix of Claude 5.5 models and GPT-6.1 (48).
 
-### Knockouts
+### Overused by AI
 
 AI uses these far more than people do, and people rarely use them at all. The checker flags each one.
 
@@ -18,9 +55,9 @@ AI uses these far more than people do, and people rarely use them at all. The ch
 | a useful | 23.7 | 0 |
 | you don't need a | 14.4 | 1.1 |
 
-### Won on points
+### Everyday words AI leans on
 
-Everyday words and habits that AI leans on. One is fine. The checker only speaks up when several land together.
+AI uses these more, but so do plenty of people. One is fine. The checker only speaks up when several land together.
 
 | Sign | AI | People |
 |---|---:|---:|
@@ -36,7 +73,7 @@ Everyday words and habits that AI leans on. One is fine. The checker only speaks
 | deliberate | 22.9 | 0 |
 | nobody | 18.6 | 2.2 |
 
-### Acquitted
+### Not a sign of AI
 
 People use these more than AI does. The checker never flags them.
 
@@ -65,7 +102,7 @@ People use these more than AI does. The checker never flags them.
 
 1,595 texts by people and 6,380 by AI: Claude Haiku 4.5 (1,595), GPT-5 mini (1,595), GPT-4o (1,595), Llama 3 70B (1,595).
 
-### Knockouts
+### Overused by AI
 
 AI uses these far more than people do, and people rarely use them at all. The checker flags each one.
 
@@ -121,9 +158,9 @@ AI uses these far more than people do, and people rarely use them at all. The ch
 | stands as | 1 | 0 |
 | cutting-edge | 1 | 0.1 |
 
-### Won on points
+### Everyday words AI leans on
 
-Everyday words and habits that AI leans on. One is fine. The checker only speaks up when several land together.
+AI uses these more, but so do plenty of people. One is fine. The checker only speaks up when several land together.
 
 | Sign | AI | People |
 |---|---:|---:|
@@ -187,7 +224,7 @@ Everyday words and habits that AI leans on. One is fine. The checker only speaks
 | myriad/plethora | 1.4 | 0.2 |
 | clearer | 1.3 | 0.3 |
 
-### Acquitted
+### Not a sign of AI
 
 People use these more than AI does. The checker never flags them.
 
@@ -213,8 +250,17 @@ People use these more than AI does. The checker never flags them.
 | etc | 0.1 | 2.9 |
 | nobody | 1.6 | 3.2 |
 
-## No winner
+## No clear answer
 
 Too close to call, or too rare to judge. Some of these are famous AI signs. The checker leaves them alone.
 
 Elara/Sarah Chen (AI 0, people 0); a kind of (AI 3, people 2); actually (AI 6.7, people 7.6); and that's (AI 0.7, people 0.4); arguably (AI 0.2, people 0.8); at its core (AI 0.1, people 0.1); at the end of the day (AI 0.1, people 0.2); basically (AI 0.7, people 1.6); boasts (AI 0.2, people 0.2); bold phrase (AI 0.1, people 0.5); boring (as praise) (AI 0.6, people 0.4); breathtaking (AI 0.6, people 0.3); bullet (AI 0, people 0); colon mid-sentence (AI 25, people 14.7); contractions (AI 76.4, people 77.1); curly quotes (AI 0, people 0); elevate (AI 1.1, people 0.3); em dash (AI 25.6, people 24.3); essentially (AI 0.8, people 0.8); experts agree (AI 1.1, people 0.6); feel free (AI 0.1, people 0.1); firstly (AI 0, people 0); footgun (AI 0, people 0); for example (AI 6.1, people 6.5); from X to Y (AI 0.6, people 0.5); game-changer (AI 0.3, people 0.1); garner (AI 0.7, people 0.3); great question (AI 0.1, people 0); groundbreaking (AI 0.4, people 0.1); heading that asks (AI 0, people 0); here's the thing (AI 0.3, people 0); hold space (AI 0, people 0); hope this helps (AI 0.5, people 0.8); in other words (AI 0.1, people 0.8); in summary (AI 0.8, people 0.3); in this post (AI 0, people 0.1); in today's world (AI 0.1, people 0.1); indeed (AI 6.3, people 8.6); it's not X, it's Y (AI 0.5, people 0.3); it's worth noting (AI 0.3, people 0.6); journey (figurative) (AI 0.6, people 0.1); key takeaway (AI 0, people 0); landscape (figurative) (AI 0.4, people 0); let's dive in (AI 0.2, people 0); load-bearing (AI 0, people 0); needless to say (AI 0.1, people 0.4); nestled (AI 1.2, people 0.4); no X, no Y (AI 1.1, people 0.7); not X but Y (AI 12.4, people 6.9); notably (AI 1.7, people 0.8); one-line closer (AI 0, people 0.1); oops (AI 0.1, people 0.1); or a second option (AI 13, people 14.5); overall, (AI 0, people 0); peace of mind (AI 0.1, people 0); peel back (AI 0.1, people 0); question (AI 32.7, people 38.8); question then short answer (AI 3.2, people 4.5); quietly (AI 3.9, people 1.8); reach for (AI 1, people 0.4); rhetorical 'The result?' (AI 0.2, people 0.3); room for (AI 1, people 0.6); semicolon (AI 37.8, people 48); sharp edges (AI 0.1, people 0.1); showcase (AI 1.3, people 0.6); something far more (AI 0.6, people 0); state-of-the-art (AI 0.3, people 0.5); streamline (AI 0.5, people 0.3); studies show (AI 1.3, people 0.9); surface (verb) (AI 2.1, people 1.2); the good news (AI 0.1, people 0); the real X (AI 0.6, people 0.1); therefore (AI 7.8, people 9); title case heading (AI 0, people 0); tricolon fragments (AI 0.7, people 0.6); utilize (AI 3.1, people 2.3); whether you're X or Y (AI 0.2, people 0); which means (AI 0.3, people 0.3); worth it/earns its (AI 0, people 0); you're not alone (AI 0.1, people 0). Numbers are from 2024-25.
+
+## Thanks
+
+- [HAP-E 2](https://huggingface.co/datasets/browndw/human-ai-parallel-corpus-2) for the matching texts, from the paper [Do LLMs write like humans?](https://arxiv.org/abs/2410.16107)
+- [Quirón](https://github.com/illien-dev/quiron) for the late 2026 posts. It rewrites from your own notes.
+- [Wikipedia's Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and [The Slop Bible](https://promptplay.io/guides/ai-slop-words-list-by-model) for signs to test.
+- The people on dev.to who wrote blog posts the slow way.
+
+None of their texts are in this repo, only the counts.

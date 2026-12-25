@@ -1,19 +1,19 @@
-"""slopkos: finds AI slop in finished words, and shows the proof for every sign.
+"""overused: finds words and habits AI overuses, and shows the proof for each one.
 
-python slopkos.py page.html post.md            check .html, .md or .txt files
-python slopkos.py -                            check text piped in
-python slopkos.py post.md --mine old1.md ...   leave alone what you already do in your own writing
-python slopkos.py new.md --before old.md       after a rewrite: were any facts added or lost?
-python slopkos.py --record "delve"             show how one sign did against people and AI
-python slopkos.py --acquitted                  signs people blame on AI that people use more
+python overused.py page.html post.md            check .html, .md or .txt files
+python overused.py -                            check text piped in
+python overused.py post.md --mine old1.md ...   leave alone what you already do in your own writing
+python overused.py new.md --before old.md       after a rewrite: were any facts added or lost?
+python overused.py --record "delve"             show how one sign did against people and AI
+python overused.py --fine                       signs people blame on AI that people use more
 
-KO      AI uses this far more than people do. Rewrite it.
-HOUSE   a writing rule with no numbers behind it, like a button that says "Submit". Rewrite it.
-POINTS  a normal word AI leans on. Only shown when several turn up together.
-LOOK    might be fine. Read it and decide.
+OVERUSED  AI uses this far more than people do. Rewrite it.
+STYLE     a writing rule with no numbers behind it, like a button that says "Submit". Rewrite it.
+PILE-UP   a normal word AI leans on. Only shown when several turn up together.
+LOOK      might be fine. Read it and decide.
 
 It only reads, it never changes a file. It can't tell you who wrote something, so never use it to accuse anyone.
-Ends with code 2 if there's a KO, a HOUSE hit or a new fact, 1 if a file can't be read, otherwise 0.
+Ends with code 2 if something is OVERUSED, breaks a STYLE rule or is a new fact, 1 if a file can't be read, otherwise 0.
 """
 import argparse
 import json
@@ -24,9 +24,9 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ARENAS = ("late 2026", "2024-25")  # newest first
+PERIODS = ("late 2026", "2024-25")  # newest first
 
-# House rules. The test texts have no web pages or app screens, so these rest on taste.
+# Style rules. The test texts have no web pages or app screens, so these rest on taste.
 HYPE = r"""\b(?:seamless(?:ly)?|effortless(?:ly)?|unleash(?:es|ing)?|supercharg(?:e|es|ed|ing)|revolutioni[sz](?:e|es|ed|ing)|game[- ]chang(?:er|ing)
 |next[- ]level|next[- ]gen(?:eration)?|cutting[- ]edge|synerg(?:y|ies)|peace of mind|hassle[- ]free|take your [\w ]{1,25} to the next level
 |we(?:['’]re| are) (?:thrilled|excited|delighted) to|look no further|say goodbye to|without further ado|in today['’]s (?:[\w-]+ ){0,3}(?:world|age|era|landscape|market)
@@ -197,11 +197,11 @@ def read(name):
 
 
 def proof(receipt):
-    """The arena where a sign did best, as (verdict, sentence)."""
-    order = {"knockout": 0, "points": 1, "acquitted": 2, "draw": 3, "no show": 4}
-    arena = min((a for a in ARENAS if a in receipt), key=lambda a: order[receipt[a]["verdict"]])
-    r = receipt[arena]
-    return r["verdict"], f"AI {r['ai']:g} in 100 texts, people {r['human']:g} ({arena})"
+    """The period where a sign did best, as (verdict, sentence)."""
+    order = {"overused": 0, "common": 1, "fine": 2, "draw": 3, "no show": 4}
+    period = min((a for a in PERIODS if a in receipt), key=lambda a: order[receipt[a]["verdict"]])
+    r = receipt[period]
+    return r["verdict"], f"AI {r['ai']:g} in 100 texts, people {r['human']:g} ({period})"
 
 
 def check(pieces, layout, mine=()):
@@ -214,24 +214,25 @@ def check(pieces, layout, mine=()):
 
     for s in load_signs():
         verdict, why = proof(receipts[s["name"]]) if s["name"] in receipts else ("draw", "")
-        if s["name"] in mine or verdict not in ("knockout", "points"):
+        if s["name"] in mine or verdict not in ("overused", "common"):
             continue
         for first, text in layout:
             for m in s["re"].finditer(text):
                 line = first + text.count("\n", 0, m.start() + len(m.group()) - len(m.group().lstrip()))
-                if verdict == "knockout":
-                    add("KO", line, f"{s['name']}: {why}", m.group())
+                if verdict == "overused":
+                    same = s["name"] == re.sub(r"\s+", " ", m.group()).strip(" ,").lower()  # no need to say the word twice
+                    add("OVERUSED", line, why if same else f"{s['name']}: {why}", m.group())
                 else:
                     points.setdefault(s["name"], [why, line, 0])[2] += 1
 
     for line, kind, text in pieces:
         for pattern, why in ((HYPE, "hype or filler"), (CLAIMS, "a claim with nothing behind it"), (BAD_NEWS, "say what happened and what to do next")):
             for m in re.finditer(one_line(pattern), text, re.I):
-                add("HOUSE", line, why, m.group())
+                add("STYLE", line, why, m.group())
         if kind == "button":
             label = text.strip(" .!→>»")
             if label.lower() in BUTTONS:
-                add("HOUSE", line, "this button could be on any site", text)
+                add("STYLE", line, "this button could be on any site", text)
             continue
         parts, run = sentences(text), []
         for s in parts + [""]:
@@ -253,8 +254,8 @@ def check(pieces, layout, mine=()):
             if seen.setdefault(k, line) != line:
                 add("LOOK", line, f"same words as line {seen[k]}", text)
 
-    # one phrase found twice counts once, and a KO beats a HOUSE hit
-    rank = {"KO": 0, "HOUSE": 1, "LOOK": 2}
+    # one phrase found twice counts once, and OVERUSED beats STYLE
+    rank = {"OVERUSED": 0, "STYLE": 1, "LOOK": 2}
     kept = [h for h in hits if not any(o != h and o[0] == h[0] and h[3] in o[3] and (rank[o[1]], -len(o[3])) < (rank[h[1]], -len(h[3])) for o in hits)]
     total = sum(len(words(t)) for _, _, t in pieces)
     if len(points) < max(CLUSTER, total / 1000 * CLUSTER_PER_1000):
@@ -300,9 +301,9 @@ def record(query):
     found = [(n, r) for n, r in load_receipts().items() if query.lower() in n.lower()]
     for name, r in found:
         print(name)
-        for arena in ARENAS:
-            a = r[arena]
-            print(f"  {arena}: {a['verdict']}. In 100 texts: people {a['human']:g}, " + ", ".join(f"{w} {v:g}" for w, v in a["writers"].items()))
+        for period in PERIODS:
+            a = r[period]
+            print(f"  {period}: {a['verdict']}. In 100 texts: people {a['human']:g}, " + ", ".join(f"{w} {v:g}" for w, v in a["writers"].items()))
     if not found:
         print(f"No sign called {query!r}. The full list is in signs.json.")
 
@@ -314,15 +315,15 @@ def main():
     ap.add_argument("--mine", nargs="+", default=[], metavar="FILE")
     ap.add_argument("--before", metavar="FILE")
     ap.add_argument("--record", metavar="SIGN")
-    ap.add_argument("--acquitted", action="store_true")
+    ap.add_argument("--fine", action="store_true")
     a = ap.parse_args()
     if a.record:
         return record(a.record)
-    if a.acquitted:
+    if a.fine:
         for name, r in load_receipts().items():
-            for arena in ARENAS:
-                if r[arena]["verdict"] == "acquitted":
-                    print(f"{name}: people {r[arena]['human']:g} in 100 texts, AI {r[arena]['ai']:g} ({arena})")
+            for period in PERIODS:
+                if r[period]["verdict"] == "fine":
+                    print(f"{name}: people {r[period]['human']:g} in 100 texts, AI {r[period]['ai']:g} ({period})")
         return 0
     if not a.files:
         ap.print_help()
@@ -347,18 +348,18 @@ def main():
             print("  No words found. If a script builds the page, save the words on the screen to a .txt file.")
             failed = True
         for line, level, why, text in hits:
-            print(f"  {level:6} line {line}: \"{text}\"  {why}")
+            print(f"  {level:8} line {line}: \"{text}\"  {why}")
         if points:
-            print("  POINTS normal words that AI leans on, too many at once:")
+            print("  PILE-UP  normal words that AI leans on, too many at once:")
             for n, (why, line, times) in sorted(points.items(), key=lambda p: -p[1][2]):
-                print(f"         {n} ({times}x, first on line {line}): {why}")
+                print(f"           {n} ({times}x, first on line {line}): {why}")
         for kind, x in change[0]:
-            print(f"  NEW    {kind} that wasn't in the original: {x}")
+            print(f"  NEW      {kind} that wasn't in the original: {x}")
         for kind, x in change[1]:
-            print(f"  GONE   {kind} that was in the original: {x}")
+            print(f"  GONE     {kind} that was in the original: {x}")
         level = [h[1] for h in hits]
-        print(f"  {level.count('KO')} KO, {level.count('HOUSE')} house, {len(points)} on points, {level.count('LOOK')} to look at" + (f", {len(change[0])} new facts" if a.before else ""))
-        bad = bad or "KO" in level or "HOUSE" in level or bool(change[0])
+        print(f"  {level.count('OVERUSED')} overused, {level.count('STYLE')} style, {len(points)} in a pile-up, {level.count('LOOK')} to look at" + (f", {len(change[0])} new facts" if a.before else ""))
+        bad = bad or "OVERUSED" in level or "STYLE" in level or bool(change[0])
     if mine:
         print("Left alone, because it's how you write: " + ", ".join(sorted(mine)))
     return 1 if failed else 2 if bad else 0

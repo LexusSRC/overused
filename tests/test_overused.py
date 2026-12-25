@@ -5,10 +5,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-SCRIPT = Path(__file__).resolve().parent.parent / "skills" / "slopkos" / "scripts" / "slopkos.py"
+SCRIPT = Path(__file__).resolve().parent.parent / "skills" / "overused" / "scripts" / "overused.py"
 
 
-class Slopkos(unittest.TestCase):
+class Overused(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
         self.addCleanup(self.dir.cleanup)
@@ -22,10 +22,10 @@ class Slopkos(unittest.TestCase):
         r = subprocess.run([sys.executable, str(SCRIPT), *args], input=text.encode() if text is not None else None, capture_output=True)
         return r.returncode, (r.stdout + r.stderr).decode("utf-8")
 
-    def test_knockout_shows_proof(self):
+    def test_overused_shows_proof(self):
         code, out = self.run_it(self.file("a.md", "# Trip\n\nThe market is a rich\ntapestry of smells.\n"))
         self.assertEqual(code, 2)
-        self.assertRegex(out, r'KO +line 4: "tapestry".*AI [\d.]+ in 100 texts, people [\d.]+')
+        self.assertRegex(out, r'OVERUSED +line 4: "tapestry".*AI [\d.]+ in 100 texts, people [\d.]+')
 
     def test_phrase_over_a_line_break(self):
         self.assertIn("testament to", self.run_it("-", text="It is a testament\nto hard work.")[1])
@@ -34,7 +34,7 @@ class Slopkos(unittest.TestCase):
         text = "I really like this bike! But the chain is very loud, so I'm taking it back on Friday. In order to pay less, bring your own parts."
         code, out = self.run_it("-", text=text)
         self.assertEqual(code, 0, out)
-        self.assertIn("0 KO, 0 house, 0 on points, 0 to look at", out)
+        self.assertIn("0 overused, 0 style, 0 in a pile-up, 0 to look at", out)
 
     def test_code_links_and_frontmatter_are_skipped(self):
         text = "---\ntitle: delve\n---\nRun `delve` first.\n\n```\ntapestry\n```\n\nSee [the docs](https://a.com/tapestry).\n"
@@ -55,9 +55,9 @@ class Slopkos(unittest.TestCase):
         self.assertNotIn("Book a repair", out)
 
     def test_one_everyday_word_is_fine_but_a_pile_is_not(self):
-        self.assertNotIn("POINTS", self.run_it("-", text="This is a practical bag.")[1])
+        self.assertNotIn("PILE-UP", self.run_it("-", text="This is a practical bag.")[1])
         pile = "A practical, robust and comprehensive plan matters. Additionally, it is crucial rather than optional, and particularly valuable."
-        self.assertIn("POINTS", self.run_it("-", text=pile)[1])
+        self.assertIn("PILE-UP", self.run_it("-", text=pile)[1])
 
     def test_your_own_voice_is_left_alone(self):
         mine = self.file("mine.md", "The vibrant green one. I said vibrant and I meant it.")
@@ -74,8 +74,8 @@ class Slopkos(unittest.TestCase):
         self.assertEqual(self.run_it(same, "--before", old)[0], 0)
         code, out = self.run_it(new, "--before", old)
         self.assertEqual(code, 2)
-        for line in ("NEW    number that wasn't in the original: 55", "NEW    name that wasn't in the original: Marco",
-                     "GONE   number that was in the original: 40", "GONE   name that was in the original: Rosa"):
+        for line in ("NEW      number that wasn't in the original: 55", "NEW      name that wasn't in the original: Marco",
+                     "GONE     number that was in the original: 40", "GONE     name that was in the original: Rosa"):
             self.assertIn(line, out)
 
     def test_problems_are_reported(self):
@@ -87,7 +87,7 @@ class Slopkos(unittest.TestCase):
 
     def test_records(self):
         self.assertIn("late 2026", self.run_it("--record", "delve")[1])
-        self.assertIn("in order to", self.run_it("--acquitted")[1])
+        self.assertIn("in order to", self.run_it("--fine")[1])
         self.assertIn("No sign called", self.run_it("--record", "zzz")[1])
 
 

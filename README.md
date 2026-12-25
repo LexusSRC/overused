@@ -1,132 +1,139 @@
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="slopkos. Red words like tapestry, delve and rather than lie in a heap on the floor. Very, really and an exclamation mark are still standing." width="100%">
-</picture></p>
+# Overused
 
-**Knocks AI slop out of your writing, and shows the proof for every sign.** The red words lost: AI leans on them. The blue ones are still standing, because people use them more.
+> A skill for Claude Code and other AI agents that finds the words AI uses too much in your writing
 
-Most AI slop lists are somebody's opinion. Here, every word and habit had to fight for its place: 1,685 texts by people against 6,498 by AI. If AI didn't use a sign more than people did, it's not on the list.
+You give it a README, a blog post, an email or a web page. It lists the words and habits that AI uses far more than people do, with the numbers for each one. Then your agent rewrites those lines and leaves the rest alone.
 
-```text
-$ python slopkos.py post.md
-post.md
-  KO     line 3: "tapestry"  tapestry: AI 6.3 in 100 texts, people 0.1 (2024-25)
-  KO     line 9: "Wrapping up"  wrapping up: AI 27.1 in 100 texts, people 0 (late 2026)
-  2 KO, 0 house, 0 on points, 0 to look at
-```
+## What makes this different?
 
-## What the fights showed
+Most lists of AI words are somebody's opinion. This one was tested.
 
-### The famous words are old news
+I counted 222 words and habits in 1,685 texts written by people and 6,498 written by AI. A word is only flagged if AI really used it more.
 
-`delve`, `tapestry` and `robust` didn't show up once in 118 blog posts by late 2026 models. Those models have new habits:
+## Getting started
 
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/new-habits-dark.svg">
-  <img src="assets/new-habits-light.svg" alt="Out of 100 blog posts. Bold list labels: AI 60, people 8. Rather than: AI 38, people 4. Wrapping up: AI 27, people 0. Practical: AI 27, people 0. A useful: AI 24, people 0." width="100%">
-</picture></p>
-
-How many blog posts in 100 have it. "Bold list labels" means list items that start with a bold label.
-
-### Some signs got blamed for nothing
-
-People use these more than AI does, so slopkos never flags them:
-
-<p><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/acquitted-dark.svg">
-  <img src="assets/acquitted-light.svg" alt="Out of 100 texts. Very: AI 16, people 34. Exclamation marks: AI 11, people 28. Really: AI 7, people 19. A lot of: AI 1, people 6. In order to: AI 0.5, people 6." width="100%">
-</picture></p>
-
-How many texts in 100 have it.
-
-### The em dash is a draw
-
-AI used it in 26 of 100 texts and people in 24. It depends on the model. GPT-5 mini used it in 63 texts and GPT-4o in fewer than 1.
-
-All the numbers are in [RESULTS.md](RESULTS.md).
-
-## Install
-
-For Claude Code, Codex, Cursor and other agents that read skills:
+Install it as a skill:
 
 ```bash
-npx skills add LexusSRC/slopkos
+npx skills add LexusSRC/overused
 ```
 
 Or as a Claude Code plugin:
 
 ```text
-/plugin marketplace add LexusSRC/slopkos
-/plugin install slopkos@slopkos
+/plugin marketplace add LexusSRC/overused
+/plugin install overused@overused
 ```
 
-Then ask for it by name: "run slopkos on my README".
+Then ask your agent:
 
-The checker also runs without any AI. It's one Python script with nothing to install:
+```text
+Run overused on my README
+```
+
+### Without an AI agent
+
+The checker is one Python script. It needs Python 3.8 or newer and nothing else. Download this repo, then run:
 
 ```bash
-python skills/slopkos/scripts/slopkos.py post.md
+python skills/overused/scripts/overused.py post.md
 ```
 
-## What it does
+It reads `.md`, `.txt` and `.html` files, and it never changes them.
 
-1. **Finds slop with proof.** Everyday words only count when several land together, because one `practical` means nothing.
-2. **Leaves your voice alone.** Give it things you wrote yourself with `--mine old-post.md`, and it skips the signs that are simply how you write.
-3. **Catches made-up facts.** AI likes to invent details to sound human. `--before original.md` lists every number, name, link and quote that wasn't in your version.
-4. **Looks at pages too.** The skill has a [short list](skills/slopkos/references/looks.md) of signs that nobody chose how a page looks.
+## Example
 
-## How often it's wrong
+This sentence:
 
-I ran it on 698 matching sets of texts that took no part in the fights, with two AI models it had never met, and on 229 other texts by late 2026 models:
+```text
+Wrapping up, the market is a rich tapestry of smells.
+```
 
-| In 100 texts | At least one KO | A pile-up of everyday words |
+Gives you this:
+
+```text
+OVERUSED line 1: "Wrapping up"  AI 27.1 in 100 texts, people 0 (late 2026)
+OVERUSED line 1: "tapestry"  AI 6.3 in 100 texts, people 0.1 (2024-25)
+2 overused, 0 style, 0 in a pile-up, 0 to look at
+```
+
+## How it works
+
+1. The script checks your text against the list.
+2. Your agent reads the text too, because a script can't notice everything.
+3. It rewrites only the lines that need it.
+4. It compares the new version with your original, so no made-up facts slip in.
+
+Each line in the report starts with one of these:
+
+| Label | What it means |
+|---|---|
+| `OVERUSED` | AI uses this far more than people do. Rewrite it |
+| `STYLE` | A writing rule with no numbers behind it, like a button that says "Submit" |
+| `PILE-UP` | Everyday words that AI likes. One is fine, so it only shows up when there are several |
+| `LOOK` | It might be fine. Read it and decide |
+
+### Options
+
+| Option | What it does |
+|---|---|
+| `--mine old-post.md` | Learns how you write, and leaves your own habits alone |
+| `--before original.md` | Lists the numbers, names, links and quotes that were added or lost in a rewrite |
+| `--record "delve"` | Shows the test results for one word |
+| `--fine` | Lists the words people use more than AI does |
+
+## What the test showed
+
+Newer AI models have new habits. `delve`, `tapestry` and `robust` didn't show up once in 118 blog posts by late 2026 models. These did:
+
+| In 100 blog posts | AI | People |
 |---|---:|---:|
-| **People** | **9** | **5** |
-| Claude Haiku 4.5 | 63 | 69 |
-| GPT-5 mini | 32 | 22 |
-| Gemma 2 27B (new to it) | 66 | 39 |
-| GPT-4o mini (new to it) | 93 | 61 |
-| Late 2026 READMEs | 27 | 7 |
-| Late 2026 emails | 14 | 13 |
-| Late 2026 stories | 12 | 0 |
+| List items that start with a bold label | 60 | 8 |
+| rather than | 38 | 4 |
+| wrapping up | 27 | 0 |
+| practical | 27 | 0 |
+| a useful | 24 | 0 |
 
-**The newest models are the weak spot.** Outside blog posts, most of what they write gets through, so a clean result doesn't mean good writing. The skill has your agent read the text too.
+People use some words more than AI does, so these are never flagged:
 
-And 9 in 100 texts by people get flagged. **Use it to edit your own writing. Never use it to accuse someone of using AI.** It also won't get you past an AI detector, and doesn't try to.
+| In 100 texts | AI | People |
+|---|---:|---:|
+| very | 16 | 34 |
+| Exclamation marks | 11 | 28 |
+| really | 7 | 19 |
+| a lot of | 1 | 6 |
 
-## How the fights work
+The long dash is close to a tie. AI used it in 26 of 100 texts, and people in 24.
 
-- **2024-25:** people wrote 1,595 texts of about 500 words each: articles, news, blogs and fiction. Four AI models were given the start of each one and wrote what came next.
-- **Late 2026:** 90 blog posts from before ChatGPT, against 118 posts that newer models wrote from the same titles.
-- What counts is how many texts have the sign, so one odd text can't win a fight.
-- Every fight runs on two halves of the texts, and a sign has to win both.
+All the results, and how the test was done, are in [RESULTS.md](RESULTS.md).
 
-Where it falls short:
+## Limits
 
-- The late 2026 round is small, and all of it is blog posts about programming.
-- There are no web pages or ads in the texts. The rules for buttons, hype and empty claims rest on taste, and the checker marks them `HOUSE`.
-- The fiction by people is old, so some fiction words may only be old-fashioned.
-- English only.
+- **It flags people too.** 9 in 100 texts written by people had at least one overused word. Use it on your own writing, and never to accuse someone of using AI.
+- **It misses a lot from the newest models.** It flagged 27 in 100 of their READMEs and 14 in 100 of their emails. A clean result doesn't mean the writing is good.
+- **It's weak on marketing copy.** There were no ads or web pages in the test, so a lot of hype gets through.
+- **It only works in English.**
+- **It won't get text past an AI detector.** That isn't what it's for.
 
-## New models, new fights
+## Project structure
 
-Slop changes with every model, so the list has to keep fighting. To run it yourself:
-
-```bash
-python bench/fetch.py          # gets the texts, about 7 minutes
-python bench/fight.py          # every sign fights again
-python bench/false_alarms.py   # how often it's wrong
+```text
+skills/overused/
+├── SKILL.md              # What the agent reads
+├── references/looks.md   # Signs that a page looks AI-made
+└── scripts/
+    ├── overused.py       # The checker
+    ├── signs.json        # The words and habits it looks for
+    └── receipts.json     # The test results for each one
+bench/                    # Runs the test again
+tests/                    # Checks that the script works
+RESULTS.md                # All the results
 ```
 
-Think a sign is missing? Add it to [signs.json](skills/slopkos/scripts/signs.json), run the fights and send a pull request with the result. If it loses, that's worth knowing too.
+## Contributing
 
-## Thanks
+If you think a word is missing, add it to [signs.json](skills/overused/scripts/signs.json) and run the test again. The steps are in [RESULTS.md](RESULTS.md#run-it-yourself). Then send a pull request with the result.
 
-- [HAP-E 2](https://huggingface.co/datasets/browndw/human-ai-parallel-corpus-2) for the matching texts, from the paper [Do LLMs write like humans?](https://arxiv.org/abs/2410.16107)
-- [Quirón](https://github.com/illien-dev/quiron) for the late 2026 posts. It's a good tool that rewrites from your own notes.
-- [Wikipedia's Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) and [The Slop Bible](https://promptplay.io/guides/ai-slop-words-list-by-model) for signs to test.
-- The people on dev.to who wrote blog posts the slow way.
+## License
 
-None of their texts are in this repo, only the counts.
-
-The banner is set in [Bebas Neue](https://github.com/dharmatype/Bebas-Neue) and the charts in Montserrat, both free under the Open Font License. The code is under the [MIT license](LICENSE).
+[MIT](LICENSE). The people whose texts and lists made the test possible are thanked in [RESULTS.md](RESULTS.md#thanks).

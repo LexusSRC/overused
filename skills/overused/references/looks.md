@@ -1,6 +1,6 @@
 # Looks
 
-Signs that nobody chose how a page looks. These rest on taste and on other people's counts, not on our fights.
+Signs that nobody chose how a page looks. These rest on taste and on other people's counts, not on our test.
 
 One question sorts all of them: **did someone choose this for this project, or did it just show up?** A chosen one can stay.
 

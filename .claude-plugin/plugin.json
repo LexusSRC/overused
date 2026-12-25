@@ -1,9 +1,9 @@
 {
-  "name": "slopkos",
-  "version": "1.0.1",
-  "description": "Knocks AI slop out of finished words and pages, and shows the proof for every sign.",
+  "name": "overused",
+  "version": "2.0.0",
+  "description": "Finds the words and habits AI overuses in finished text and pages, and shows the proof for each one.",
   "author": { "name": "LexusSRC", "url": "https://github.com/LexusSRC" },
-  "homepage": "https://github.com/LexusSRC/slopkos",
+  "homepage": "https://github.com/LexusSRC/overused",
   "license": "MIT",
-  "keywords": ["writing", "ai-slop", "editing", "copy", "design"]
+  "keywords": ["writing", "editing", "copy", "design"]
 }
